@@ -11,7 +11,7 @@ This repository contains a data science project aimed at analyzing the primary d
 ---
 
 ## 🔗 Project Resources & Links
-1. **Dataset Source**: [Kaggle - Student Stress Factors](https://www.kaggle.com/datasets/wardabilal/student-stress-analysis/data)[cite: 2, 3]
+1. **Dataset Source**: [Kaggle - Student Stress Factors](https://www.kaggle.com/datasets/wardabilal/student-stress-analysis/data)
 
 
 ---
